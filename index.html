@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Komal Golani — Learning & Development, Generative AI, corporate training and technology education.">
+<title>Komal Golani | AI & Learning Development</title>
+<style>
+:root{--navy:#111a35;--ink:#20243a;--muted:#65708a;--gold:#e4bd48;--cream:#fbf8ef;--white:#fff;--purple:#7255c7;--line:#e8e5dc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(251,248,239,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.navinner{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.4px}.brand span{color:var(--purple)}.navlinks{display:flex;gap:25px;font-size:14px;color:#4c536b}.navlinks a:hover{color:var(--purple)}
+.hero{background:radial-gradient(circle at 82% 20%,#433b79 0,transparent 33%),linear-gradient(125deg,#111a35,#20264b 70%,#33265e);color:white;padding:96px 0 88px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:50px;align-items:center}.eyebrow{display:inline-block;border:1px solid rgba(255,255,255,.25);border-radius:30px;padding:7px 14px;color:#f3d779;font-size:12px;letter-spacing:1.2px;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,68px);line-height:1.06;letter-spacing:-2px;margin:22px 0 18px}.hero p{font-size:18px;color:#e2e5f0;max-width:680px;margin:0 0 28px}.gold{color:#f0cf69}
+.actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:9px;font-weight:700;font-size:14px;transition:.2s}.btn-primary{background:var(--gold);color:#171a2b}.btn-primary:hover{transform:translateY(-2px);background:#f1d36e}.btn-outline{border:1px solid rgba(255,255,255,.45);color:white}.btn-outline:hover{background:rgba(255,255,255,.1)}
+.profile-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:28px;box-shadow:0 24px 70px rgba(0,0,0,.2)}.profile-mark{width:68px;height:68px;border-radius:18px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:25px;font-weight:900;margin-bottom:18px}.profile-card h2{font-size:21px;margin:0 0 5px}.profile-card p{font-size:14px;margin:0;color:#d8dced}.taglist{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.tag{font-size:11px;border:1px solid rgba(255,255,255,.22);padding:6px 9px;border-radius:20px;color:#f5e8bd}
+section{padding:78px 0}.section-kicker{color:var(--purple);font-weight:800;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}.section-title{font-size:clamp(29px,4vw,42px);letter-spacing:-1px;line-height:1.15;margin:10px 0 14px}.lead{max-width:760px;color:var(--muted);font-size:17px;margin:0}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fact{background:white;border:1px solid var(--line);border-radius:14px;padding:20px}.fact strong{display:block;font-size:25px;color:var(--purple)}.fact span{font-size:13px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 8px 24px rgba(31,36,58,.035)}.icon{width:42px;height:42px;border-radius:12px;background:#f0ebff;color:var(--purple);display:grid;place-items:center;font-size:20px;margin-bottom:16px}.card h3{margin:0 0 8px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+.ai-band{background:#f0ecff}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.credential{padding:16px 0;border-bottom:1px solid #dcd5f3}.credential:last-child{border:0}.credential strong{display:block}.credential span{font-size:13px;color:var(--muted)}
+.experience{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}.exp{background:white;border:1px solid var(--line);border-radius:14px;padding:20px}.exp h3{margin:0 0 4px;font-size:17px}.exp .role{color:var(--purple);font-weight:700;font-size:13px}.exp p{font-size:14px;color:var(--muted);margin:9px 0 0}
+
+.platform-card{display:flex;flex-direction:column;min-height:190px;position:relative}
+.platform-card .platform-label{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--purple);font-weight:800}
+.platform-card h3{margin:10px 0 7px}
+.platform-card p{flex:1}
+.platform-card a{display:inline-flex;align-items:center;gap:7px;margin-top:17px;color:var(--purple);font-size:13px;font-weight:800}
+.platform-card a:hover{text-decoration:underline}
+.cta{background:linear-gradient(120deg,#171f40,#33265e);color:white;border-radius:22px;padding:45px;display:flex;justify-content:space-between;gap:30px;align-items:center}.cta h2{font-size:32px;line-height:1.15;margin:0 0 10px}.cta p{color:#dce0ef;margin:0;max-width:630px}
+footer{padding:30px 0;color:#777d91;font-size:13px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+@media(max-width:800px){.hero-grid,.about-grid,.two-col{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.navlinks{gap:12px;font-size:12px}.profile-card{max-width:460px}.hero{padding:70px 0}}
+@media(max-width:560px){.navinner{height:auto;min-height:66px;align-items:flex-start;padding:16px 0;gap:12px;flex-direction:column}.navlinks{flex-wrap:wrap}.cards,.experience,.facts{grid-template-columns:1fr}.cta{padding:28px;display:block}.cta .btn{margin-top:20px}section{padding:58px 0}h1{letter-spacing:-1.4px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap navinner"><a class="brand" href="#home">KOMAL <span>GOLANI</span></a><div class="navlinks"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#ai">AI Learning</a><a href="#platforms">My Platforms</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+<header class="hero" id="home"><div class="wrap hero-grid"><div><span class="eyebrow">Learning • Technology • Future-ready skills</span><h1>AI-powered learning.<br><span class="gold">Human-led growth.</span></h1><p>I’m Komal Golani — a Learning & Development and technology professional focused on corporate training, Generative AI, technical education and workforce upskilling.</p><div class="actions"><a class="btn btn-primary" href="https://www.linkedin.com/in/komalgolani/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a><a class="btn btn-outline" href="#contact">Discuss a Training Need</a></div></div><aside class="profile-card"><div class="profile-mark">KG</div><h2>Komal Golani</h2><p>AI & Learning Development Professional</p><div class="taglist"><span class="tag">Learning & Development</span><span class="tag">Generative AI</span><span class="tag">Corporate Training</span><span class="tag">Technical Education</span><span class="tag">Instructional Design</span></div></aside></div></header>
+<main>
+<section id="about"><div class="wrap about-grid"><div><span class="section-kicker">About me</span><h2 class="section-title">Connecting technology, learning and business capability.</h2><p class="lead">I bring 11 years of overall IT experience, including 5 years across Learning & Development, technical training, instructional design, learning content development and team coordination. I enjoy translating complex technology into practical, engaging learning experiences that help people build confidence and capability.</p></div><div class="facts"><div class="fact"><strong>11 years</strong><span>Overall IT experience</span></div><div class="fact"><strong>5 years</strong><span>L&D and training experience</span></div><div class="fact"><strong>Tech + L&D</strong><span>Bridging technical knowledge and learning</span></div><div class="fact"><strong>AI-focused</strong><span>Continuous learning in Generative AI and AI literacy</span></div></div></div></section>
+<section id="expertise" style="background:#fff"><div class="wrap"><span class="section-kicker">What I do</span><h2 class="section-title">Areas of expertise</h2><p class="lead">Learning solutions shaped around people, practical application and evolving workplace needs.</p><div class="cards">
+<article class="card"><div class="icon">◎</div><h3>Learning & Development</h3><p>Learning initiatives, capability development, trainer enablement, training coordination and learning execution.</p></article>
+<article class="card"><div class="icon">✦</div><h3>Generative AI & AI Literacy</h3><p>Exploring AI concepts, tools, agents and practical ways to support learning, productivity and workplace readiness.</p></article>
+<article class="card"><div class="icon">▣</div><h3>Corporate & Technical Training</h3><p>Technical education and training across programming, emerging technologies and workplace capability topics.</p></article>
+<article class="card"><div class="icon">⌘</div><h3>Instructional Design</h3><p>Learning content, curriculum development, digital learning resources and learner-focused experiences.</p></article>
+<article class="card"><div class="icon">◇</div><h3>Trainer Development</h3><p>Educator support, content reviews, task reviews, coordination and learning quality practices.</p></article>
+<article class="card"><div class="icon">⌁</div><h3>Technology Education</h3><p>Python, JavaScript, HTML, CSS, React Native, data science concepts and programming education.</p></article>
+</div></div></section>
+<section class="ai-band" id="ai"><div class="wrap two-col"><div><span class="section-kicker">Continuous learning</span><h2 class="section-title">Building fluency in Generative AI and AI-enabled learning.</h2><p class="lead">I’m interested in how AI can support learning design, accelerate content development, strengthen AI literacy and help teams adapt to changing skills requirements.</p></div><div class="card"><div class="credential"><strong>AI Orchestrator Workshop</strong><span>Outskill · Foundations, platforms, AI agents, tools and workflows</span></div><div class="credential"><strong>Generative AI Mastermind</strong><span>Outskill · Generative AI learning programme</span></div><div class="credential"><strong>AI Literacy</strong><span>IBM SkillsBuild · AI literacy learning</span></div></div></div></section>
+
+<section id="platforms" style="background:#fff"><div class="wrap">
+<span class="section-kicker">Find me online</span>
+<h2 class="section-title">Explore my work & platforms.</h2>
+<p class="lead">Connect with me professionally, explore my development work, learn programming, and read reflections on meditation and personal growth.</p>
+<div class="cards">
+<article class="card platform-card"><span class="platform-label">Professional Network</span><h3>LinkedIn</h3><p>Connect with me for Learning & Development, Generative AI, corporate training and professional opportunities.</p><a href="https://www.linkedin.com/in/komalgolani/" target="_blank" rel="noopener">Visit LinkedIn ↗</a></article>
+<article class="card platform-card"><span class="platform-label">Technology & Development</span><h3>Developer Portfolio</h3><p>Explore my GitHub profile, programming work, coding projects and technology experiments.</p><a href="https://github.com/KomalGolani" target="_blank" rel="noopener">Explore GitHub ↗</a></article>
+<article class="card platform-card"><span class="platform-label">Meditation & Well-being</span><h3>OmShanti</h3><p>Read articles and reflections on meditation, inner peace, spirituality and mindful living.</p><a href="https://meditation591.wordpress.com/" target="_blank" rel="noopener">Visit OmShanti ↗</a></article>
+<article class="card platform-card"><span class="platform-label">Learning Channel</span><h3>ProgrammingGuruExpert</h3><p>Watch programming tutorials and learn Python and other technology concepts.</p><a href="https://www.youtube.com/@ProgrammingGuruExpert" target="_blank" rel="noopener">Watch on YouTube ↗</a></article>
+<article class="card platform-card"><span class="platform-label">Social Updates</span><h3>Instagram</h3><p>Follow my Instagram account for updates and programming-related content.</p><a href="https://www.instagram.com/programmingguruexpert/" target="_blank" rel="noopener">Follow on Instagram ↗</a></article>
+</div></div></section>
+<section id="experience"><div class="wrap"><span class="section-kicker">Professional journey</span><h2 class="section-title">Experience across technology and learning.</h2><div class="experience">
+<div class="exp"><h3>WhiteHat Jr / BYJU’S</h3><div class="role">Senior Learning & Development Specialist</div><p>Learning and development experience within technology education, training and learner-focused content.</p></div>
+<div class="exp"><h3>Lionbridge Technologies</h3><div class="role">Localization Engineer / Web Quality Specialist</div><p>Experience in software and e-learning quality, test execution, usability checks and collaboration with distributed teams.</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="cta"><div><h2>Let’s build future-ready capabilities.</h2><p>Open to conversations about L&D leadership, AI-enabled learning, corporate training, technical education and workforce upskilling opportunities.</p></div><a class="btn btn-primary" href="https://www.linkedin.com/in/komalgolani/" target="_blank" rel="noopener">Contact me on LinkedIn ↗</a></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year">2026</span> Komal Golani. All rights reserved.</span><span><a href="https://www.linkedin.com/in/komalgolani/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://linktr.ee/komalgolani" target="_blank" rel="noopener">Linktree</a></span></div></footer>
+</body></html>
